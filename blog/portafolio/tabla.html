@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos y Carrito de Compras</title>
+    </head>
+<body>
+    <main>
+        <section id="catalogo-productos">
+            <h2>🛒 Catálogo de Productos de Barbería</h2>
+            <p>Selecciona los artículos que deseas agregar a tu pedido:</p>
+
+            <table border="1" width="100%">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Producto</th>
+                        <th>Descripción</th>
+                        <th>Precio Unitario</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>P001</td>
+                        <td>Máquina de Corte Profesional</td>
+                        <td>Motor potente con cuchillas autoafilables de titanio.</td>
+                        <td>$100.000</td>
+                        <td><button onclick="agregarPedido('Máquina de Corte', 100000)">Añadir</button></td>
+                    </tr>
+                    <tr>
+                        <td>P002</td>
+                        <td>Tijeras de Entresacar (Set)</td>
+                        <td>Acero inoxidable japonés, ideal para texturizar el cabello.</td>
+                        <td>$250.000</td>
+                        <td><button onclick="agregarPedido('Tijeras de Entresacar',250000)">Añadir</button></td>
+                    </tr>
+                    <tr>
+                        <td>P003</td>
+                        <td>Capa de Corte Deluxe</td>
+                        <td>Material antiestático e impermeable, cierre ajustable.</td>
+                        <td>$60.000</td>
+                        <td><button onclick="agregarPedido('Capa de Corte', 60000)">Añadir</button></td>
+                    </tr>
+                    <tr>
+                        <td>P004</td>
+                        <td>Aceite Lubricante para Cuchillas</td>
+                        <td>Envase de 100ml, mantiene la máquina fría y lubricada.</td>
+                        <td>$50.000</td>
+                        <td><button onclick="agregarPedido('Aceite Lubricante', 50000)">Añadir</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <hr>
+        <section id="carrito-compras">
+            <h2>Carrito de Compras (Tu Pedido)</h2>
+            <p>Lista de pedidos generada dinámicamente o simulada con una lista `<ul>`.</p>
+            <ul id="lista-pedidos">
+                <li>1 x Máquina de Corte Profesional - $100.000</li>
+                <li>2 x Aceite Lubricante para Cuchillas - $50.000 </li>
+                <li>1 x Tijeras de Entresacar (Set) - $250000</li>
+                </ul>
+            <h3>Total Estimado del Pedido: $146.50</h3>
+            <button style="background-color: green; color: white; padding: 10px;">Finalizar Compra</button>
+        </section>
+    </main>
+</body>
+</html>
